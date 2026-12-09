@@ -1,17 +1,17 @@
 {
-  "updated_at": 1796847006,
+  "updated_at": 1796847305,
   "positions": {
-    "1458184": {
-      "chain": "robinhood",
-      "exchange": "uniswapv3",
-      "net_roi": -214.13,
-      "fee_apr": 175.77
-    },
     "1426517": {
       "chain": "robinhood",
       "exchange": "uniswapv3",
       "net_roi": -216.34,
       "fee_apr": 141.17
+    },
+    "1458184": {
+      "chain": "robinhood",
+      "exchange": "uniswapv3",
+      "net_roi": -230.52,
+      "fee_apr": 174.58
     }
   },
   "wallet_collateral": {},
@@ -113,34 +113,18 @@
       "in_range": true
     },
     {
-      "nft_id": 6791808,
-      "pool": "0x8ea1727d4ede95a7eb006a97aa315f122fe0af5b",
+      "nft_id": 7132428,
+      "pool": "0xbb5507daae822ba89c4da61bbfdf4b49a1666bac",
       "token0": "0x4200000000000000000000000000000000000006",
-      "token1": "0x6b2504a03ca4d43d0d73776f6ad46dab2f2a4cfd",
-      "token0_symbol": "WETH",
-      "token1_symbol": "REI",
-      "token0_decimals": 18,
-      "token1_decimals": 18,
-      "tick_lower": 126500,
-      "tick_upper": 126600,
-      "fee_tier": "10000",
-      "underlying_value": 4197.33,
-      "fee_apr": 0.0,
-      "in_range": true
-    },
-    {
-      "nft_id": 6942411,
-      "pool": "0xc6d8e2ec135ff406a4abe0571476aee128fd7359",
-      "token0": "0x5b2193fdc451c1f847be09ca9d13a4bf60f8c86b",
       "token1": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
-      "token0_symbol": "UP",
+      "token0_symbol": "WETH",
       "token1_symbol": "cbBTC",
       "token0_decimals": 18,
       "token1_decimals": 8,
-      "tick_lower": -371200,
-      "tick_upper": -371100,
-      "fee_tier": "10000",
-      "underlying_value": 942.5,
+      "tick_lower": -265380,
+      "tick_upper": -265370,
+      "fee_tier": "500",
+      "underlying_value": 12508.29,
       "fee_apr": 0.0,
       "in_range": true
     },
@@ -161,22 +145,6 @@
       "in_range": true
     },
     {
-      "nft_id": 6618361,
-      "pool": "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
-      "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-      "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
-      "token0_symbol": "USDC",
-      "token1_symbol": "NVDAc",
-      "token0_decimals": 6,
-      "token1_decimals": 8,
-      "tick_lower": -2770,
-      "tick_upper": -2760,
-      "fee_tier": "500",
-      "underlying_value": 2292.81,
-      "fee_apr": 0.0,
-      "in_range": true
-    },
-    {
       "nft_id": 2664109,
       "pool": "0x0ac1a4dfbd2607b6c556dc5c13d2bc095f8fb254",
       "token0": "0x4200000000000000000000000000000000000006",
@@ -193,6 +161,38 @@
       "in_range": true
     },
     {
+      "nft_id": 325160,
+      "pool": "0x644032146cf140963b530eb76a0fd8fd463be041",
+      "token0": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
+      "token1": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+      "token0_symbol": "CASHCAT",
+      "token1_symbol": "WETH",
+      "token0_decimals": 18,
+      "token1_decimals": 18,
+      "tick_lower": -103000,
+      "tick_upper": -102900,
+      "fee_tier": "10000",
+      "underlying_value": 3276.44,
+      "fee_apr": 0.0,
+      "in_range": true
+    },
+    {
+      "nft_id": 297094,
+      "pool": "0x05afb8e895e77ce70f79056137ea606b05bf5abd",
+      "token0": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+      "token1": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
+      "token0_symbol": "WETH",
+      "token1_symbol": "SPY",
+      "token0_decimals": 18,
+      "token1_decimals": 18,
+      "tick_lower": 7250,
+      "tick_upper": 7300,
+      "fee_tier": "3000",
+      "underlying_value": 606.42,
+      "fee_apr": 0.0,
+      "in_range": true
+    },
+    {
       "nft_id": 257658,
       "pool": "0x644032146cf140963b530eb76a0fd8fd463be041",
       "token0": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
@@ -204,23 +204,7 @@
       "tick_lower": -103000,
       "tick_upper": -102900,
       "fee_tier": "10000",
-      "underlying_value": 4684.44,
-      "fee_apr": 0.0,
-      "in_range": true
-    },
-    {
-      "nft_id": 6358303,
-      "pool": "0x599c4225fe90214795a0be228d20d7680f8ced15",
-      "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-      "token1": "0xb20000000000000000000016e38fd364d271ba28",
-      "token0_symbol": "USDC",
-      "token1_symbol": "ANTc",
-      "token0_decimals": 6,
-      "token1_decimals": 8,
-      "tick_lower": -1860,
-      "tick_upper": -1850,
-      "fee_tier": "500",
-      "underlying_value": 662.83,
+      "underlying_value": 4718.98,
       "fee_apr": 0.0,
       "in_range": true
     },
@@ -236,25 +220,9 @@
       "tick_lower": -887200,
       "tick_upper": 887200,
       "fee_tier": "10000",
-      "underlying_value": 1602.07,
-      "fee_apr": 499.4378,
+      "underlying_value": 1585.71,
+      "fee_apr": 499.4047,
       "in_range": true
-    },
-    {
-      "nft_id": 6834015,
-      "pool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
-      "token0": "0x4200000000000000000000000000000000000006",
-      "token1": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-      "token0_symbol": "WETH",
-      "token1_symbol": "USDC",
-      "token0_decimals": 18,
-      "token1_decimals": 6,
-      "tick_lower": -203250,
-      "tick_upper": -203240,
-      "fee_tier": "500",
-      "underlying_value": 9381.86,
-      "fee_apr": 1624.8464,
-      "in_range": false
     },
     {
       "nft_id": 650947,
@@ -270,6 +238,38 @@
       "fee_tier": "10000",
       "underlying_value": 38814.07,
       "fee_apr": 3218.9692,
+      "in_range": true
+    },
+    {
+      "nft_id": 6918256,
+      "pool": "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
+      "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
+      "token0_symbol": "USDC",
+      "token1_symbol": "NVDAc",
+      "token0_decimals": 6,
+      "token1_decimals": 8,
+      "tick_lower": -2750,
+      "tick_upper": -2740,
+      "fee_tier": "500",
+      "underlying_value": 3282.46,
+      "fee_apr": 0.0,
+      "in_range": true
+    },
+    {
+      "nft_id": 5838666,
+      "pool": "0x25b45ff27bd03dafa0c0bf458762ffd0911fa9de",
+      "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "token1": "0xb2000000000000000000006f944897540579d3f2",
+      "token0_symbol": "USDC",
+      "token1_symbol": "HOODc",
+      "token0_decimals": 6,
+      "token1_decimals": 8,
+      "tick_lower": 3150,
+      "tick_upper": 3160,
+      "fee_tier": "500",
+      "underlying_value": 590.63,
+      "fee_apr": 0.0,
       "in_range": true
     },
     {
@@ -289,22 +289,6 @@
       "in_range": false
     },
     {
-      "nft_id": 6834010,
-      "pool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
-      "token0": "0x4200000000000000000000000000000000000006",
-      "token1": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-      "token0_symbol": "WETH",
-      "token1_symbol": "USDC",
-      "token0_decimals": 18,
-      "token1_decimals": 6,
-      "tick_lower": -203270,
-      "tick_upper": -203260,
-      "fee_tier": "500",
-      "underlying_value": 10605.55,
-      "fee_apr": 2513.4391,
-      "in_range": false
-    },
-    {
       "nft_id": 47087456,
       "pool": "0x82321f3beb69f503380d6b233857d5c43562e2d0",
       "token0": "0x4200000000000000000000000000000000000006",
@@ -319,6 +303,70 @@
       "underlying_value": 3224.69,
       "fee_apr": 0.0001,
       "in_range": false
+    },
+    {
+      "nft_id": 5998855,
+      "pool": "0x08537fb017485dab8bdd9af3fb7d9cd56e98cb61",
+      "token0": "0x0a4c9cb2778ab3302996a34befcf9a8bc288c33b",
+      "token1": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "token0_symbol": "XSGD",
+      "token1_symbol": "USDC",
+      "token0_decimals": 6,
+      "token1_decimals": 6,
+      "tick_lower": -2572,
+      "tick_upper": -2571,
+      "fee_tier": "100",
+      "underlying_value": 594.14,
+      "fee_apr": 0.0,
+      "in_range": true
+    },
+    {
+      "nft_id": 6282054,
+      "pool": "0x4a7af46bc8abc00048c6c7920a1488daf568366c",
+      "token0": "0x4200000000000000000000000000000000000006",
+      "token1": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "token0_symbol": "WETH",
+      "token1_symbol": "USDC",
+      "token0_decimals": 18,
+      "token1_decimals": 6,
+      "tick_lower": -203150,
+      "tick_upper": -203100,
+      "fee_tier": "3000",
+      "underlying_value": 599.03,
+      "fee_apr": 0.0,
+      "in_range": false
+    },
+    {
+      "nft_id": 5480017,
+      "pool": "0x1fb0642cfa71994b7572a104d99cfec6b58615e4",
+      "token0": "0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2",
+      "token1": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "token0_symbol": "O",
+      "token1_symbol": "USDC",
+      "token0_decimals": 18,
+      "token1_decimals": 6,
+      "tick_lower": -278400,
+      "tick_upper": -278200,
+      "fee_tier": "20000",
+      "underlying_value": 2965.55,
+      "fee_apr": 0.0,
+      "in_range": true
+    },
+    {
+      "nft_id": 6137541,
+      "pool": "0x18907cae5a9c7b45f85c5d2e1f7508c27c134f83",
+      "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "token1": "0xb200000000000000000000f720c26062bc3067da",
+      "token0_symbol": "USDC",
+      "token1_symbol": "TTWOc",
+      "token0_decimals": 6,
+      "token1_decimals": 8,
+      "tick_lower": -8740,
+      "tick_upper": -8730,
+      "fee_tier": "500",
+      "underlying_value": 851.02,
+      "fee_apr": 0.0,
+      "in_range": true
     },
     {
       "nft_id": 26307021,
@@ -417,22 +465,6 @@
       "in_range": false
     },
     {
-      "nft_id": 6350010,
-      "pool": "0xcfddb3690fa5782c0de447ed62a502da65e9ce00",
-      "token0": "0x22af33fe49fd1fa80c7149773dde5890d3c76f3b",
-      "token1": "0x4200000000000000000000000000000000000006",
-      "token0_symbol": "BNKR",
-      "token1_symbol": "WETH",
-      "token0_decimals": 18,
-      "token1_decimals": 18,
-      "tick_lower": -159600,
-      "tick_upper": -159400,
-      "fee_tier": "20000",
-      "underlying_value": 854.84,
-      "fee_apr": 0.0,
-      "in_range": true
-    },
-    {
       "nft_id": 1003599,
       "pool": "0xb2db90085145826e2e11e49363a99f5a8f433eba",
       "token0": "0xab21c285529b867a1c037c5e0fdd5ae5cfc66dfb",
@@ -444,8 +476,8 @@
       "tick_lower": -887200,
       "tick_upper": 887200,
       "fee_tier": "10000",
-      "underlying_value": 1427.07,
-      "fee_apr": 44.6907,
+      "underlying_value": 1412.4,
+      "fee_apr": 44.6891,
       "in_range": true
     },
     {
@@ -481,22 +513,6 @@
       "in_range": true
     },
     {
-      "nft_id": 5480017,
-      "pool": "0x1fb0642cfa71994b7572a104d99cfec6b58615e4",
-      "token0": "0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2",
-      "token1": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-      "token0_symbol": "O",
-      "token1_symbol": "USDC",
-      "token0_decimals": 18,
-      "token1_decimals": 6,
-      "tick_lower": -278400,
-      "tick_upper": -278200,
-      "fee_tier": "20000",
-      "underlying_value": 2960.41,
-      "fee_apr": 0.0,
-      "in_range": true
-    },
-    {
       "nft_id": 389584,
       "pool": "0x9b64026574395b1cfaa68458761b9f492a266be6",
       "token0": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
@@ -513,6 +529,22 @@
       "in_range": true
     },
     {
+      "nft_id": 6791004,
+      "pool": "0x8ea1727d4ede95a7eb006a97aa315f122fe0af5b",
+      "token0": "0x4200000000000000000000000000000000000006",
+      "token1": "0x6b2504a03ca4d43d0d73776f6ad46dab2f2a4cfd",
+      "token0_symbol": "WETH",
+      "token1_symbol": "REI",
+      "token0_decimals": 18,
+      "token1_decimals": 18,
+      "tick_lower": 126600,
+      "tick_upper": 126700,
+      "fee_tier": "10000",
+      "underlying_value": 4117.61,
+      "fee_apr": 0.0,
+      "in_range": true
+    },
+    {
       "nft_id": 111046,
       "pool": "0x9870c395bfa68c9f23d7c232fa5a37bf063aae35",
       "token0": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
@@ -526,6 +558,22 @@
       "fee_tier": "10000",
       "underlying_value": 5617.8,
       "fee_apr": 3777.9798,
+      "in_range": true
+    },
+    {
+      "nft_id": 6955940,
+      "pool": "0x8ea1727d4ede95a7eb006a97aa315f122fe0af5b",
+      "token0": "0x4200000000000000000000000000000000000006",
+      "token1": "0x6b2504a03ca4d43d0d73776f6ad46dab2f2a4cfd",
+      "token0_symbol": "WETH",
+      "token1_symbol": "REI",
+      "token0_decimals": 18,
+      "token1_decimals": 18,
+      "tick_lower": 126600,
+      "tick_upper": 126700,
+      "fee_tier": "10000",
+      "underlying_value": 7525.59,
+      "fee_apr": 0.0,
       "in_range": true
     },
     {
@@ -561,6 +609,22 @@
       "in_range": false
     },
     {
+      "nft_id": 461820,
+      "pool": "0x087a93f7d5ae0fc87a3961674e0c9627581d7c94b39501c0ce8118a46e3ac931",
+      "token0": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "token1": "0xcccccccccc33d538dbc2ee4feab0a7a1ff4e8a94",
+      "token0_symbol": "USDC",
+      "token1_symbol": "CFG",
+      "token0_decimals": 6,
+      "token1_decimals": 18,
+      "tick_lower": 296348,
+      "tick_upper": 296349,
+      "fee_tier": "23330",
+      "underlying_value": 15978.25,
+      "fee_apr": 205.3395,
+      "in_range": true
+    },
+    {
       "nft_id": 1779924,
       "pool": "0xd78480cafef722d75519e13b9f516e5704d0d659",
       "token0": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
@@ -588,24 +652,8 @@
       "tick_lower": -887200,
       "tick_upper": 887200,
       "fee_tier": "10000",
-      "underlying_value": 1557.37,
-      "fee_apr": 36.0972,
-      "in_range": true
-    },
-    {
-      "nft_id": 461820,
-      "pool": "0x087a93f7d5ae0fc87a3961674e0c9627581d7c94b39501c0ce8118a46e3ac931",
-      "token0": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-      "token1": "0xcccccccccc33d538dbc2ee4feab0a7a1ff4e8a94",
-      "token0_symbol": "USDC",
-      "token1_symbol": "CFG",
-      "token0_decimals": 6,
-      "token1_decimals": 18,
-      "tick_lower": 296348,
-      "tick_upper": 296349,
-      "fee_tier": "23330",
-      "underlying_value": 16048.45,
-      "fee_apr": 194.8736,
+      "underlying_value": 1541.36,
+      "fee_apr": 36.0952,
       "in_range": true
     },
     {
@@ -705,22 +753,6 @@
       "in_range": false
     },
     {
-      "nft_id": 6281668,
-      "pool": "0x4a7af46bc8abc00048c6c7920a1488daf568366c",
-      "token0": "0x4200000000000000000000000000000000000006",
-      "token1": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-      "token0_symbol": "WETH",
-      "token1_symbol": "USDC",
-      "token0_decimals": 18,
-      "token1_decimals": 6,
-      "tick_lower": -203300,
-      "tick_upper": -203250,
-      "fee_tier": "3000",
-      "underlying_value": 599.44,
-      "fee_apr": 0.0,
-      "in_range": false
-    },
-    {
       "nft_id": 257666,
       "pool": "0x644032146cf140963b530eb76a0fd8fd463be041",
       "token0": "0x020bfc650a365f8bb26819deaabf3e21291018b4",
@@ -732,7 +764,7 @@
       "tick_lower": -103000,
       "tick_upper": -102900,
       "fee_tier": "10000",
-      "underlying_value": 15920.98,
+      "underlying_value": 15996.2,
       "fee_apr": 0.0,
       "in_range": true
     },
@@ -865,22 +897,6 @@
       "in_range": true
     },
     {
-      "nft_id": 86208,
-      "pool": "0x2e8b5774887b71e4f806b6d4d9e6eb26cc4d17da",
-      "token0": "0x4200000000000000000000000000000000000006",
-      "token1": "0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083",
-      "token0_symbol": "WETH",
-      "token1_symbol": "DRV",
-      "token0_decimals": 18,
-      "token1_decimals": 18,
-      "tick_lower": 84800,
-      "tick_upper": 85000,
-      "fee_tier": "20000",
-      "underlying_value": 10284.66,
-      "fee_apr": 57.5787,
-      "in_range": true
-    },
-    {
       "nft_id": 22794,
       "pool": "0xd3809a151f64f42b3e32ceaf0730976f9802b0dc",
       "token0": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
@@ -894,22 +910,6 @@
       "fee_tier": "10000",
       "underlying_value": 2814.81,
       "fee_apr": 2378.9578,
-      "in_range": true
-    },
-    {
-      "nft_id": 3377276,
-      "pool": "0x67ba8dbedc6d7f93f0f5967aa2420715f1edc756",
-      "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-      "token1": "0xb20000000000000000000058b8c947e44011dfe6",
-      "token0_symbol": "USDC",
-      "token1_symbol": "NFLXc",
-      "token0_decimals": 6,
-      "token1_decimals": 8,
-      "tick_lower": 5180,
-      "tick_upper": 5190,
-      "fee_tier": "500",
-      "underlying_value": 1799.99,
-      "fee_apr": 0.0,
       "in_range": true
     },
     {
@@ -941,22 +941,6 @@
       "tick_upper": 288800,
       "fee_tier": "20000",
       "underlying_value": 2739.86,
-      "fee_apr": 0.0,
-      "in_range": true
-    },
-    {
-      "nft_id": 6269946,
-      "pool": "0x63e2f44e2aaefd747ff32bec73035e7c35090099",
-      "token0": "0xcb585250f852c6c6bf90434ab21a00f02833a4af",
-      "token1": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
-      "token0_symbol": "cbXRP",
-      "token1_symbol": "cbBTC",
-      "token0_decimals": 6,
-      "token1_decimals": 8,
-      "tick_lower": -64300,
-      "tick_upper": -64200,
-      "fee_tier": "10000",
-      "underlying_value": 4624.67,
       "fee_apr": 0.0,
       "in_range": true
     },
@@ -993,22 +977,6 @@
       "in_range": false
     },
     {
-      "nft_id": 543188,
-      "pool": "0x78c00c4ac1e0922293b113c7c8900266dae54cf50396f9d1686497c5b75b446d",
-      "token0": "0x0000000000000000000000000000000000000000",
-      "token1": "0xb10cb07ca2cdac77fbb5707f6690301f9d036f45",
-      "token0_symbol": "ETH",
-      "token1_symbol": "WIN",
-      "token0_decimals": 18,
-      "token1_decimals": 8,
-      "tick_lower": -57420,
-      "tick_upper": -49500,
-      "fee_tier": "99000",
-      "underlying_value": 593.18,
-      "fee_apr": 783.6701,
-      "in_range": true
-    },
-    {
       "nft_id": 4435117,
       "pool": "0x5480a1684776826bc7c98123635ed38accedaa6adeb49f73bc5e87975c1ef995",
       "token0": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
@@ -1022,6 +990,38 @@
       "fee_tier": "50000",
       "underlying_value": 500.13,
       "fee_apr": 566.0811,
+      "in_range": true
+    },
+    {
+      "nft_id": 7081231,
+      "pool": "0x0f21a72a02dc78217c2987826d061500aecf7707",
+      "token0": "0x4200000000000000000000000000000000000006",
+      "token1": "0x6985884c4392d348587b19cb9eaaf157f13271cd",
+      "token0_symbol": "WETH",
+      "token1_symbol": "ZRO",
+      "token0_decimals": 18,
+      "token1_decimals": 18,
+      "tick_lower": 77200,
+      "tick_upper": 77300,
+      "fee_tier": "10000",
+      "underlying_value": 1884.19,
+      "fee_apr": 0.0,
+      "in_range": true
+    },
+    {
+      "nft_id": 543188,
+      "pool": "0x78c00c4ac1e0922293b113c7c8900266dae54cf50396f9d1686497c5b75b446d",
+      "token0": "0x0000000000000000000000000000000000000000",
+      "token1": "0xb10cb07ca2cdac77fbb5707f6690301f9d036f45",
+      "token0_symbol": "ETH",
+      "token1_symbol": "WIN",
+      "token0_decimals": 18,
+      "token1_decimals": 8,
+      "tick_lower": -57420,
+      "tick_upper": -49500,
+      "fee_tier": "99000",
+      "underlying_value": 585.33,
+      "fee_apr": 776.5532,
       "in_range": true
     },
     {
@@ -1041,19 +1041,35 @@
       "in_range": true
     },
     {
-      "nft_id": 244803,
-      "pool": "0xa3b0df55f5e1d261371aebf7e8a14c7cc6c2e0825285bf6e23807a504fd06209",
-      "token0": "0x431402e8b9de9aa016c743880e04e517074d8cec",
-      "token1": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
-      "token0_symbol": "HEGIC",
-      "token1_symbol": "USD0",
+      "nft_id": 86208,
+      "pool": "0x2e8b5774887b71e4f806b6d4d9e6eb26cc4d17da",
+      "token0": "0x4200000000000000000000000000000000000006",
+      "token1": "0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083",
+      "token0_symbol": "WETH",
+      "token1_symbol": "DRV",
       "token0_decimals": 18,
-      "token1_decimals": 6,
-      "tick_lower": -348000,
-      "tick_upper": -331000,
-      "fee_tier": "100000",
-      "underlying_value": 23797.38,
-      "fee_apr": 536.995,
+      "token1_decimals": 18,
+      "tick_lower": 84800,
+      "tick_upper": 85000,
+      "fee_tier": "20000",
+      "underlying_value": 11365.22,
+      "fee_apr": 57.1066,
+      "in_range": true
+    },
+    {
+      "nft_id": 3381049,
+      "pool": "0x67ba8dbedc6d7f93f0f5967aa2420715f1edc756",
+      "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "token1": "0xb20000000000000000000058b8c947e44011dfe6",
+      "token0_symbol": "USDC",
+      "token1_symbol": "NFLXc",
+      "token0_decimals": 6,
+      "token1_decimals": 8,
+      "tick_lower": 5170,
+      "tick_upper": 5180,
+      "fee_tier": "500",
+      "underlying_value": 889.44,
+      "fee_apr": 0.0,
       "in_range": true
     },
     {
@@ -1089,6 +1105,22 @@
       "in_range": true
     },
     {
+      "nft_id": 244803,
+      "pool": "0xa3b0df55f5e1d261371aebf7e8a14c7cc6c2e0825285bf6e23807a504fd06209",
+      "token0": "0x431402e8b9de9aa016c743880e04e517074d8cec",
+      "token1": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+      "token0_symbol": "HEGIC",
+      "token1_symbol": "USD0",
+      "token0_decimals": 18,
+      "token1_decimals": 6,
+      "tick_lower": -348000,
+      "tick_upper": -331000,
+      "fee_tier": "100000",
+      "underlying_value": 24097.7,
+      "fee_apr": 515.861,
+      "in_range": true
+    },
+    {
       "nft_id": 1150990,
       "pool": "0xdf47636bf318f9d5cc9aafe38f7e7bf893d58fac",
       "token0": "0x8f8221afbb33998d8584a2b05749ba73c37a938a",
@@ -1100,8 +1132,8 @@
       "tick_lower": -887220,
       "tick_upper": 887220,
       "fee_tier": "3000",
-      "underlying_value": 785.39,
-      "fee_apr": 2062.6313,
+      "underlying_value": 777.32,
+      "fee_apr": 2062.2911,
       "in_range": true
     },
     {
@@ -1116,8 +1148,8 @@
       "tick_lower": 207322,
       "tick_upper": 207333,
       "fee_tier": "99010",
-      "underlying_value": 2342.99,
-      "fee_apr": 595.4657,
+      "underlying_value": 2311.97,
+      "fee_apr": 592.7813,
       "in_range": true
     },
     {
@@ -1169,22 +1201,6 @@
       "in_range": true
     },
     {
-      "nft_id": 74825,
-      "pool": "0x71d7bf33936111a0e7fb9832d4b140b252643c10a41a9a69ebdb30ba4b7dc872",
-      "token0": "0x1a88df1cfe15af22b3c4c783d4e6f7f9e0c1885d",
-      "token1": "0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f",
-      "token0_symbol": "stkGHO",
-      "token1_symbol": "GHO",
-      "token0_decimals": 18,
-      "token1_decimals": 18,
-      "tick_lower": -600,
-      "tick_upper": 0,
-      "fee_tier": "30000",
-      "underlying_value": 86604.04,
-      "fee_apr": 721.909,
-      "in_range": true
-    },
-    {
       "nft_id": 394705,
       "pool": "0x943f1c91b9def2a389685c4ed52bf245a3c07bf4",
       "token0": "0x4200000000000000000000000000000000000006",
@@ -1198,6 +1214,22 @@
       "fee_tier": "10000",
       "underlying_value": 2543.68,
       "fee_apr": 349.1989,
+      "in_range": true
+    },
+    {
+      "nft_id": 74825,
+      "pool": "0x71d7bf33936111a0e7fb9832d4b140b252643c10a41a9a69ebdb30ba4b7dc872",
+      "token0": "0x1a88df1cfe15af22b3c4c783d4e6f7f9e0c1885d",
+      "token1": "0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f",
+      "token0_symbol": "stkGHO",
+      "token1_symbol": "GHO",
+      "token0_decimals": 18,
+      "token1_decimals": 18,
+      "tick_lower": -600,
+      "tick_upper": 0,
+      "fee_tier": "30000",
+      "underlying_value": 85482.37,
+      "fee_apr": 714.9833,
       "in_range": true
     },
     {
@@ -1582,38 +1614,6 @@
       "fee_tier": "48000",
       "underlying_value": 2582.57,
       "fee_apr": 595.4779,
-      "in_range": true
-    },
-    {
-      "nft_id": 105555,
-      "pool": "0xcc28456d4ff980cee3457ca809a257e52cd9cdb0",
-      "token0": "0x0578d8a44db98b23bf096a382e016e29a5ce0ffe",
-      "token1": "0x4200000000000000000000000000000000000006",
-      "token0_symbol": "HIGHER",
-      "token1_symbol": "WETH",
-      "token0_decimals": 18,
-      "token1_decimals": 18,
-      "tick_lower": -109400,
-      "tick_upper": -81600,
-      "fee_tier": "10000",
-      "underlying_value": 789.08,
-      "fee_apr": 1690.9412,
-      "in_range": false
-    },
-    {
-      "nft_id": 2968675,
-      "pool": "0x94a177b18c83123e6b6202191dcdd092e5638fcb",
-      "token0": "0x444045b0ee1ee319a660a5e3d604ca0ffa35acaa",
-      "token1": "0x55d398326f99059ff775485246999027b3197955",
-      "token0_symbol": "BTW",
-      "token1_symbol": "USDT",
-      "token0_decimals": 18,
-      "token1_decimals": 18,
-      "tick_lower": 7000,
-      "tick_upper": 8400,
-      "fee_tier": "10000",
-      "underlying_value": 556.42,
-      "fee_apr": 1789.0691,
       "in_range": true
     }
   ]
