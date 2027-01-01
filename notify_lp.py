@@ -3,9 +3,9 @@
 
 import json, os, sys, urllib.request
 
-_TG_ENV    = '/home/masus/tg_bot.env'
+_TG_ENV    = '/home/masus/tg/bot/tg_bot.env'
 TG_TOKEN   = next((l.split('=',1)[1].strip() for l in open(_TG_ENV) if l.startswith('TELEGRAM_TOKEN=')), '')
-TG_CHAT_ID = open('/home/masus/tg_chat_id.txt').read().strip()
+TG_CHAT_ID = open('/home/masus/tg/bot/tg_chat_id.txt').read().strip()
 
 WALLET1    = '0x9c16bc8f1104e4d2f72267eb981fa12de7cc4a6f'
 CHAIN_ID   = 8453
